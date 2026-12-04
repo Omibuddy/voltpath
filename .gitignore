@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+# local notes and third-party documents, not for redistribution
+PLAN.md
+docs/

@@ -1,0 +1,8 @@
+deepagents
+langchain
+langsmith
+langchain-google-genai
+langchain-groq
+langchain-nvidia-ai-endpoints
+python-dotenv
+groq
