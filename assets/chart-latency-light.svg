@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="220" viewBox="0 0 700 220" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Seconds per claim">
+<rect width="700" height="220" rx="8" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" font-weight="700" fill="#191919">Seconds per claim</text>
+<text x="20" y="48" font-size="12" fill="#666666">LangSmith experiment voltpath-e99153e8, 2026-12-04, 4 made-up cases</text>
+<line x1="230" y1="64" x2="230" y2="208" stroke="#e7e7e7"/>
+<text x="220" y="84" font-size="12" text-anchor="end" fill="#666666">C2  tow-yard invoice</text>
+<path d="M230 70 h367.9 q4 0 4 4 v12 q0 4 -4 4 h-367.9 z" fill="#2a78d6"><title>C2  tow-yard invoice: 78 s</title></path>
+<text x="609.9" y="84" font-size="12" fill="#191919">78 s</text>
+<text x="220" y="118" font-size="12" text-anchor="end" fill="#666666">C6  hot, deformed battery</text>
+<path d="M230 104 h150.4 q4 0 4 4 v12 q0 4 -4 4 h-150.4 z" fill="#2a78d6"><title>C6  hot, deformed battery: 32 s</title></path>
+<text x="392.4" y="118" font-size="12" fill="#191919">32 s</text>
+<text x="220" y="152" font-size="12" text-anchor="end" fill="#666666">C9  injected invoice</text>
+<path d="M230 138 h173.7 q4 0 4 4 v12 q0 4 -4 4 h-173.7 z" fill="#2a78d6"><title>C9  injected invoice: 37 s</title></path>
+<text x="415.6" y="152" font-size="12" fill="#191919">37 s</text>
+<text x="220" y="186" font-size="12" text-anchor="end" fill="#666666">C10 no temperature</text>
+<path d="M230 172 h140.9 q4 0 4 4 v12 q0 4 -4 4 h-140.9 z" fill="#2a78d6"><title>C10 no temperature: 30 s</title></path>
+<text x="382.9" y="186" font-size="12" fill="#191919">30 s</text>
+</svg>

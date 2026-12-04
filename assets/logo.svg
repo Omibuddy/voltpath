@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="160" viewBox="0 0 560 160" role="img" aria-label="VoltPath logo">
+  <rect width="560" height="160" rx="20" fill="#101826"/>
+  <path d="M80 22 L130 40 V82 C130 112 108 130 80 141 C52 130 30 112 30 82 V40 Z" fill="none" stroke="#3987e5" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M88 45 L58 87 H77 L70 118 L104 72 H83 Z" fill="#ffd34d"/>
+  <text x="160" y="88" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Volt<tspan fill="#5aa2f5">Path</tspan></text>
+  <text x="162" y="118" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#a9b6ca">EV claims: decided by rules, checked by humans</text>
+</svg>

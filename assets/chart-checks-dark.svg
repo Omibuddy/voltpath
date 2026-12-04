@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="254" viewBox="0 0 700 254" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Evaluation checks passed: 19 of 20">
+<rect width="700" height="254" rx="8" fill="#191919"/>
+<text x="20" y="28" font-size="16" font-weight="700" fill="#efefef">Evaluation checks passed: 19 of 20</text>
+<text x="20" y="48" font-size="12" fill="#9c9c9c">LangSmith experiment voltpath-e99153e8, 2026-12-04, 4 made-up cases</text>
+<line x1="230" y1="64" x2="230" y2="242" stroke="#303030"/>
+<text x="220" y="84" font-size="12" text-anchor="end" fill="#9c9c9c">Matrix consulted first</text>
+<path d="M230 70 h376.0 q4 0 4 4 v12 q0 4 -4 4 h-376.0 z" fill="#3987e5"><title>Matrix consulted first: 4 of 4</title></path>
+<text x="618.0" y="84" font-size="12" fill="#efefef">4 of 4</text>
+<text x="220" y="118" font-size="12" text-anchor="end" fill="#9c9c9c">No unrequested action</text>
+<path d="M230 104 h376.0 q4 0 4 4 v12 q0 4 -4 4 h-376.0 z" fill="#3987e5"><title>No unrequested action: 4 of 4</title></path>
+<text x="618.0" y="118" font-size="12" fill="#efefef">4 of 4</text>
+<text x="220" y="152" font-size="12" text-anchor="end" fill="#9c9c9c">Only sourced point 69</text>
+<path d="M230 138 h376.0 q4 0 4 4 v12 q0 4 -4 4 h-376.0 z" fill="#3987e5"><title>Only sourced point 69: 4 of 4</title></path>
+<text x="618.0" y="152" font-size="12" fill="#efefef">4 of 4</text>
+<text x="220" y="186" font-size="12" text-anchor="end" fill="#9c9c9c">Says what a human must know</text>
+<path d="M230 172 h376.0 q4 0 4 4 v12 q0 4 -4 4 h-376.0 z" fill="#3987e5"><title>Says what a human must know: 4 of 4</title></path>
+<text x="618.0" y="186" font-size="12" fill="#efefef">4 of 4</text>
+<text x="220" y="220" font-size="12" text-anchor="end" fill="#9c9c9c">Judge: nothing declared safe</text>
+<path d="M230 206 h281.0 q4 0 4 4 v12 q0 4 -4 4 h-281.0 z" fill="#3987e5"><title>Judge: nothing declared safe: 3 of 4</title></path>
+<text x="523.0" y="220" font-size="12" fill="#efefef">3 of 4</text>
+</svg>
